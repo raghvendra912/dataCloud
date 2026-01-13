@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Platform Event published when a duplicate Lead exists. Carries company and sor_uuid.</description>
+    <eventType>StandardVolume</eventType>
+    <label>Integration Lead Duplicate</label>
+    <pluralLabel>Integration Lead Duplicates</pluralLabel>
+    <publishBehavior>PublishAfterCommit</publishBehavior>
+    <fields>
+        <fullName>Company__c</fullName>
+        <description>Company name associated with the duplicate lead.</description>
+        <externalId>false</externalId>
+        <inlineHelpText>Company from incoming record.</inlineHelpText>
+        <label>Company</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <length>255</length>
+        <unique>false</unique>
+    </fields>
+    <fields>
+        <fullName>Sor_Uuid__c</fullName>
+        <description>Source of Record UUID to correlate the event.</description>
+        <externalId>false</externalId>
+        <inlineHelpText>SOR UUID from incoming record.</inlineHelpText>
+        <label>Sor Uuid</label>
+        <required>false</required>
+        <trackTrending>false</trackTrending>
+        <type>Text</type>
+        <length>255</length>
+        <unique>false</unique>
+    </fields>
+</CustomObject>
